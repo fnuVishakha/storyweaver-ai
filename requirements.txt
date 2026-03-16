@@ -1,0 +1,7 @@
+streamlit
+requests
+google-auth
+google-cloud-texttospeech
+moviepy==1.0.3
+pillow
+numpy
